@@ -10,11 +10,7 @@ body {
     height: 100%;
 }
 
-.container {
-    margin: 0 auto;
-    width: 100%;
-    max-width: 1400px;
-}
+
 
 .clear {
     clear: both;
@@ -25,6 +21,14 @@ header {
     height: 230px;
     background-color: white;
 }
+
+header .container {
+    margin: 0 auto;
+    height: 230;
+}
+
+
+
 
 header div.logo {
     float: left;
